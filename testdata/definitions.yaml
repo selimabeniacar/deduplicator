@@ -1,0 +1,13 @@
+scenarios:
+  - id: 1
+    definition: "Given a user is logged in When they click logout Then they are redirected to login page"
+  - id: 2
+    definition: "Given a shopping cart has items When the user clicks checkout Then the order summary is displayed"
+  - id: 3
+    definition: "Given an admin user is on the dashboard When they click delete user Then a confirmation dialog appears"
+  - id: 4
+    definition: "Given a user is on the search page When they enter a query and press enter Then relevant results are displayed"
+  - id: 5
+    definition: "Given a user has a saved payment method When they select it during checkout Then the payment details are auto-filled"
+  - id: 6
+    definition: "Given a new visitor lands on the homepage When they click sign up Then the registration form is shown"

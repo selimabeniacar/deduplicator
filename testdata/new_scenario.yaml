@@ -1,0 +1,1 @@
+definition: "Given a user is authenticated When they click sign out Then they see the login screen"
